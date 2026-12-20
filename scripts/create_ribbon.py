@@ -29,10 +29,10 @@ def create_material(name, color, metallic, roughness):
 
 
 graphite = create_material(
-    "Mytaller - Graphite",
-    (0.045, 0.055, 0.07),
-    0.85,
-    0.24
+    "Mytaller - Graphite", # name
+    (0.045, 0.055, 0.07), #color rgb
+    0.85, # metallic
+    0.24 # Roughtness
 )
 
 orange = create_material(
